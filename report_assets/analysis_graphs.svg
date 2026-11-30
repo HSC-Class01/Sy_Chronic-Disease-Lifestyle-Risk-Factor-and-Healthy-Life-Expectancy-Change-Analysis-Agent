@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<rect width="1200" height="720" fill="#fff"/>
+<style>text{font-family:Arial,'Noto Sans KR',sans-serif;fill:#222}.title{font-size:25px;font-weight:700}.sub{font-size:17px}.axis{stroke:#555;stroke-width:2}.grid{stroke:#ddd;stroke-width:1}.line1{fill:none;stroke:#2463a6;stroke-width:5}.line2{fill:none;stroke:#d97706;stroke-width:5}.dot{fill:#2463a6}</style>
+<text x="40" y="42" class="title">예시 그래프 — 실제 관측 데이터가 아닌 분석 구조 설명용 도식</text>
+<text x="40" y="78" class="sub">실제 국가·연도별 자료를 수집한 뒤 아래와 같은 형태로 추세와 연관성을 확인한다.</text>
+<text x="55" y="130" class="title">A. 국가별 연도 추세 비교 (개념도)</text>
+<g transform="translate(85,160)">
+<line x1="0" y1="0" x2="0" y2="390" class="axis"/><line x1="0" y1="390" x2="470" y2="390" class="axis"/>
+<line x1="0" y1="98" x2="470" y2="98" class="grid"/><line x1="0" y1="195" x2="470" y2="195" class="grid"/><line x1="0" y1="293" x2="470" y2="293" class="grid"/>
+<polyline points="0,300 94,275 188,235 282,190 376,150 470,110" class="line1"/>
+<polyline points="0,340 94,320 188,285 282,245 376,220 470,200" class="line2"/>
+<text x="0" y="425" class="sub">연도 →</text><text x="-5" y="-15" class="sub">지표 수준</text>
+<text x="490" y="130" class="sub" fill="#2463a6">위험요인 지표 예</text><text x="490" y="160" class="sub" fill="#d97706">건강 결과 지표 예</text>
+<text x="490" y="205" class="sub">※ 선의 방향·값은</text><text x="490" y="232" class="sub">실제 결과를 뜻하지 않음</text>
+</g>
+<text x="650" y="130" class="title">B. 위험요인과 건강 결과의 관계 (개념도)</text>
+<g transform="translate(680,160)">
+<line x1="0" y1="0" x2="0" y2="390" class="axis"/><line x1="0" y1="390" x2="440" y2="390" class="axis"/>
+<line x1="0" y1="98" x2="440" y2="98" class="grid"/><line x1="0" y1="195" x2="440" y2="195" class="grid"/><line x1="0" y1="293" x2="440" y2="293" class="grid"/>
+<circle cx="45" cy="80" r="7" class="dot"/><circle cx="95" cy="130" r="7" class="dot"/><circle cx="140" cy="120" r="7" class="dot"/><circle cx="180" cy="200" r="7" class="dot"/><circle cx="225" cy="185" r="7" class="dot"/><circle cx="275" cy="260" r="7" class="dot"/><circle cx="320" cy="240" r="7" class="dot"/><circle cx="375" cy="315" r="7" class="dot"/>
+<text x="0" y="425" class="sub">위험요인 수준 →</text><text x="-10" y="-15" class="sub">건강 결과 지표</text>
+<text x="0" y="465" class="sub">점들은 설명용 배치이며 실제 국가 자료가 아님.</text>
+</g>
+<text x="40" y="690" class="sub">분석 시 단위·지표 정의를 맞추고, 교란 요인을 고려하며, 상관관계를 인과관계로 단정하지 않는다.</text>
+</svg>
