@@ -1,3 +1,11 @@
+# 📊 대시보드 바로가기
+
+**[건강수명·만성질환 분석 대시보드 열기](index.html)** · [HTML 파일 직접 보기](https://github.com/HSC-Class01/Sy_Chronic-Disease-Lifestyle-Risk-Factor-and-Healthy-Life-Expectancy-Change-Analysis-Agent/blob/main/index.html)
+
+> 대시보드는 저장소 최상위 폴더의 `index.html`에 있습니다. GitHub Pages를 켜면 웹사이트 주소로도 공개할 수 있습니다.
+
+---
+
 # 만성질환·생활습관 위험요인과 건강수명 변화 분석 에이전트
 ## 보건·의료 데이터 분석 보고서
 
